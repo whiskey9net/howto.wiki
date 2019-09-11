@@ -12,6 +12,9 @@ mysql -u username -p < example.sql
 DROP TABLE tablename;
 DROP DATABASE dbname;
 ```
+```
+SHOW VARIABLES LIKE "secure_file_priv";
+```
 
 #### Select last entry
 ```

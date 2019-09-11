@@ -27,3 +27,18 @@ mysql
           results
    -N     --skip-column-names
 ```
+
+#### my.cnf ...
+```
+[mysqld]
+
+#--- LOGS --------------------------------------------
+log_error            =   /var/log/mysql/error.log
+
+general_log_file     =   /var/log/mysql/mysql.log
+general_log          =   1
+
+log_slow_queries     =   /var/log/mysql/mysql-slow.log
+long_query_time      =   2
+#-----------------------------------------------------
+```

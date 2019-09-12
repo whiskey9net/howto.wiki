@@ -6,6 +6,7 @@ mdadm --detail /dev/md2
 #### Fstab file configuration
 ```
 [Device] [Mount Point] [FS Type] [Options] [Dump] [Pass]
+--------------------------------------------------------
 
 <device>        The device/partition (by /dev location or UUID) that contain a file
                 system.

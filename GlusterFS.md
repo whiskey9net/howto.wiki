@@ -25,5 +25,6 @@
 
 #### Create distrubuted volume vol01
 ```
-sudo gluster volume create vol01 replica 2 transport tcp storage01:/gluster/vol01 storage02:/gluster/vol01 force
+sudo gluster volume create vol01 replica 2 transport tcp \
+storage01:/gluster/vol01 storage02:/gluster/vol01 force
 ```

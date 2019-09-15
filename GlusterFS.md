@@ -1,4 +1,4 @@
-## Install GlusterFS (Ansible task)
+#### Install GlusterFS (Ansible task)
 ```
 - name: Install dependencies for GlusterFS
   apt:
@@ -27,4 +27,10 @@
 ```
 sudo gluster volume create vol01 replica 2 transport tcp \
 storage01:/gluster/vol01 storage02:/gluster/vol01 force
+```
+
+#### Common commands
+```
+gluster volume info vol01
+gluster volume start vol01
 ```

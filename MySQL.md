@@ -18,9 +18,12 @@ SHOW VARIABLES LIKE "secure_file_priv";
 
 #### Select last entry
 ```
-SELECT column_name FROM table_name  
-ORDER BY column_name DESC  
-LIMIT 1;
+SELECT name FROM cities ORDER BY name DESC LIMIT 1;
+```
+
+#### Counting all of the rows in a table 
+```
+SELECT COUNT(*) FROM cities;
 ```
 
 #### mysql ...

@@ -1,3 +1,13 @@
+#### General info
+```
+mysqld_safe - is the recommended way to start a mysqld server on Unix.
+  mysqld_safe adds some safety features such as restarting the server when an
+  error occurs and logging runtime information to an error log.
+
+  mysqld_safe reads all options from the [mysqld], [server], and [mysqld_safe]
+  sections in option files.
+```
+
 #### Common examples
 ```
 GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';

@@ -84,6 +84,7 @@ general_log          =   1
 
 log_slow_queries     =   /var/log/mysql/mysql-slow.log
 long_query_time      =   2
+log-queries-not-using-indexes
 #-----------------------------------------------------
 
 #--- INCLUDES ----------------------------------------

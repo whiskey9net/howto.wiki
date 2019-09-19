@@ -92,3 +92,9 @@ log-queries-not-using-indexes
 !includedir          /data/mysql/my.d
 #-----------------------------------------------------
 ```
+
+#### Bckups
+```
+innobackupex  --stream=tar ./| lz4 | ssh upload@backup1  \
+  "cat - > /ssd0/upload/sql/mysql_backup.tar.lz4"
+```

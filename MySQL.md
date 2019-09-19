@@ -55,6 +55,8 @@ ORDER BY (data_length + index_length) DESC;
 ```
 #### Drop multiple databases
 ```
+#!/bin/bash
+
 DB_TO_DROP=`mysql -s -e "show databases;" |grep "somedb_"`
 for db in $DB_TO_DROP; do
     echo "DROPPING: $db"

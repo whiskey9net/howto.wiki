@@ -53,7 +53,14 @@ SELECT
 FROM information_schema.TABLES
 ORDER BY (data_length + index_length) DESC;
 ```
-
+#### Drop multiple databases
+```
+DB_TO_DROP=`mysql -s -e "show databases;" |grep "somedb_"`
+for db in $DB_TO_DROP; do
+    echo "DROPPING: $db"
+    #mysql -s -e "DROP DATABASE $db;"
+done
+```
 
 #### mysql ...
 ```

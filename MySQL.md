@@ -26,6 +26,24 @@ SELECT name FROM cities ORDER BY name DESC LIMIT 1;
 SELECT COUNT(*) FROM cities;
 ```
 
+#### Get size of MySQL databases
+```
+SELECT table_schema "mydb",
+        ROUND(SUM(data_length + index_length) / 1024 / 1024, 1) "DB Size in MB"
+FROM information_schema.tables
+GROUP BY table_schema;
+```
+
+#### Get the size of the specific table in MySQL
+```
+SELECT
+    table_name AS `Table`,
+    round(((data_length + index_length) / 1024 / 1024), 2) `Size in MB`
+FROM information_schema.TABLES
+WHERE table_schema = ‘db_name’
+    AND table_name = ‘table_name’;
+```
+
 #### Get the size of all tables, descending order
 ```
 SELECT

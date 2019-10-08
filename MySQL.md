@@ -10,6 +10,26 @@ mysqld_safe - is the recommended way to start a mysqld server on Unix.
 
 #### Common examples
 ```
+***** Users **********************************************************************
+
+SELECT User, Host FROM mysql.user;
+
+CREATE USER 'username'@'%'         IDENTIFIED BY 'passwrod';
+CREATE USER 'username'@'localhost' IDENTIFIED BY 'passwrod';
+ 
+ALTER USER 'username'@'localhost' IDENTIFIED BY 'passwrod';
+  -- or
+SET PASSWORD FOR 'username'@'localhost' ='passwrod'
+
+SELECT User, Host FROM mysql.user;
+ 
+GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';
+  -- The asterisks in this command refer to the database and table (respectively).
+ 
+FLUSH PRIVILEGES;
+
+**********************************************************************************
+
 GRANT ALL PRIVILEGES ON *.* TO 'username'@'localhost' IDENTIFIED BY 'password';
 CREATE DATABASE dbname;
 USE dbname;

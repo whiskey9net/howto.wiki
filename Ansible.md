@@ -24,3 +24,12 @@
     owner: admin1
     group: admin1
 ```
+```
+- name: Copy file with owner and permissions
+  copy:
+    src: /srv/myfiles/foo.conf
+    dest: /etc/foo.conf
+    owner: foo
+    group: foo
+    mode: '0644'
+```

@@ -14,3 +14,13 @@
     name: apache2
     state: started
     enabled: yes
+```
+```
+- name: Create a directory if it does not exist
+  file:
+    path: /etc/some_directory
+    state: directory
+    mode: '0755'
+    owner: admin1
+    group: admin1
+```

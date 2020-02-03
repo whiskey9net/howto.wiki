@@ -33,3 +33,14 @@
     group: foo
     mode: '0644'
 ```
+```
+- name: Enable service my_iptables
+  service:
+    name: my_iptables
+    enabled: yes
+  register: my_iptables
+
+- name: Reload systemctl daemon
+  shell: systemctl daemon-reload; systemctl start my_iptables
+  when:
+    - my_iptables.changed

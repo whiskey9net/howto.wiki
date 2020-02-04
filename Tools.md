@@ -33,7 +33,7 @@ set_var EASYRSA_REQ_OU         "Community"
 ./easyrsa gen-dh
 openvpn --genkey --secret ta.key
 
---- CLIENT ----
+--- client ----
 
 ./easyrsa gen-req client1 nopass
 ./easyrsa sign-req client client1

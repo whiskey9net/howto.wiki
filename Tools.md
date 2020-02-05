@@ -1,3 +1,27 @@
+#### Netplan
+```
+### Bridge example
+
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    ens1:
+      dhcp4: no
+      dhcp6: no
+
+  bridges:
+    br0:
+      dhcp4: no
+      dhcp4: no
+      addresses: [10.0.0.1/24]
+      gateway4: 10.0.0.254
+      nameservers:
+        addresses: [10.0.0.10]
+      interfaces:
+        - ens1
+```
+
 #### iperf
 ```
 apt-get install iperf

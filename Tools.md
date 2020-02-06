@@ -37,7 +37,6 @@ services:
 ### docker-compose
 
 docker-compose -p app -f compose-app.yml up -d --build
-
 ```
 
 ***

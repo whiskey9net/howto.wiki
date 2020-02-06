@@ -30,8 +30,14 @@ services:
   app:
     build: /storage/builds/app-dashboard
     hostname: 'app'
-    port:
+    ports:
       - 80:80
+```
+```
+### docker-compose
+
+docker-compose -p app -f compose-app.yml up -d --build
+
 ```
 
 ***

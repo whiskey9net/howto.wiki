@@ -30,7 +30,7 @@ systemctl mask systemd-networkd-wait-online.service
 
 ***
 
-#### iperf
+#### iPerf
 ```
 apt-get install iperf
 

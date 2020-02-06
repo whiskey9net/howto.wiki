@@ -14,6 +14,27 @@ RUN apt-get update && apt-get upgrade -y && apt-get install -y \
   wget \
   && rm -rf /var/lib/apt/lists/* 
 ```
+```
+### Docker compose.yml example
+
+version: '3'
+services:
+  mysql:
+    image: mysql:8
+    hostname: 'mysql'
+    environment:
+      - MYSQL_ROOT_PASSWORD=mysqlpass
+    volumes:
+      - '/zbox/desearch/docker/mysql1/data:/var/lib/mysql'
+  app:
+    build: /zbox/desearch/docker/builds/app-dashboard
+    hostname: 'app'
+    port:
+      - 80:80
+
+```
+
+***
 
 #### Netplan
 ```

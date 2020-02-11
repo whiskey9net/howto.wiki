@@ -1,3 +1,10 @@
+#### MySQL
+```
+mysqld --initialize --user=mysql
+...
+SET PASSWORD = PASSWORD('your_new_password');
+```
+
 #### Docker
 ```
 ### Dokerfile example
